@@ -2,6 +2,8 @@
 
 A deep learning pipeline that reads NASA Kepler light curves and separates real exoplanet transits from false positives such as eclipsing binary stars.
 
+Try the demo online: [exoplanet-finder on Streamlit](https://exoplanet-finder-emwyeu24cx94qrat5efxka.streamlit.app)
+
 When a planet passes in front of its star, the star's brightness drops by a tiny amount. But many other things produce similar dips, for example two stars eclipsing each other. This project builds a 1D convolutional neural network that learns to tell them apart, following the approach Google researchers used to discover Kepler-90i, the eighth planet in its system (Shallue & Vanderburg, 2018).
 
 ## Results
