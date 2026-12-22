@@ -1,0 +1,24 @@
+# Separate project with its own repository
+f1_predictor/
+
+# Raw data: too large for GitHub, re-downloadable
+lcs/
+exoTrain.csv
+exoTest.csv
+
+# Old outputs, download logs and scratch files
+views_old/
+speedtest/
+lk_tmp_script/
+done_stars.txt
+failed.csv
+failed_old.csv
+debug.py
+binary = input*
+
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.log
