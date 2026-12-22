@@ -38,7 +38,8 @@ Kepler-90 was left out of training completely. The model scores all 7 previously
 **Kepler-90i is missed.** Its transit is only about 90 parts per million deep, far shallower than most training examples. The dip is visible in the local view at the correct time, but it is buried in noise, and the model reads it as a likely false positive.
 
 ![Kepler-90i views](kepler90i_views.png)
- Shallue & Vanderburg recovered it using a larger training set and an ensemble of models, and weak, low signal-to-noise planets are the main target for future work.
+
+Shallue & Vanderburg recovered Kepler-90i using a larger training set and an ensemble of models. Weak, low signal-to-noise planets like it are the main target for future work.
 
 ![Example views](example_views.png)
 
