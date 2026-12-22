@@ -74,9 +74,11 @@ pipeline.py               # shared functions: detrending, folding, binning, mask
 build_views.py            # downloads light curves from MAST and builds the training views
 01_build_dataset.ipynb    # fetches the KOI labels
 02_train_model.ipynb      # trains, evaluates, and runs the Kepler-90 demo
-00_kaggle_baseline.ipynb  # earlier baseline on the Kaggle exoplanet dataset
+exoplanet.ipynb           # earlier work: the Kaggle baseline, then the first KOI download experiments
 koi_labels.csv            # labels from the NASA Exoplanet Archive
 ```
+
+`exoplanet.ipynb` needs `exoTrain.csv` and `exoTest.csv` from the "Exoplanet Hunting in Deep Space" (Kepler labelled time series) dataset on Kaggle. They aren't in this repository, because `exoTrain.csv` is over GitHub's 100 MB file limit.
 
 ## How to run
 
