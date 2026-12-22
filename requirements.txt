@@ -1,4 +1,6 @@
-streamlit
-tensorflow
-numpy
-matplotlib
+# Pinned to the versions exoplanet_cnn.keras was trained and saved with.
+tensorflow==2.22.0
+keras==3.16.0
+numpy==2.4.6
+matplotlib==3.11.2
+streamlit==1.68.0
